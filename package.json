@@ -1,0 +1,20 @@
+{
+  "name": "live-poll",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "server": "npm start --prefix server",
+    "client": "npm start --prefix client",
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "start:prod": "npm run build && npm start --prefix server",
+    "install-all": "npm install --prefix client && npm install --prefix server"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  
+  "dependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
