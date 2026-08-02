@@ -1,0 +1,128 @@
+.navbar{
+    position:fixed;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: rgba(15,15,15,0.5);
+    backdrop-filter: blur(20px);
+    box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    color: #fff;
+    top:0;
+    left:0;
+    right:0;
+    z-index: 1000;
+    
+    
+}
+
+.navbar-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.navbar-logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 800;
+    font-size: 1.4rem;
+    gap: 10px;
+    letter-spacing: -0.5px;
+}
+    
+.navbar-logo:hover{
+    opacity: 0.8;
+}
+
+.navbar-logo-icon{
+    font-size: 2rem;
+    color: var(--primary);
+    filter: drop-shadow(0 0 8px rgba(108,99,255,0.8));
+    animation: pulse-glow 2s infinite ease-in-out;
+}
+
+@keyframes pulse-glow {
+  
+  50% {
+    filter: drop-shadow(0 0 16px rgba(108,99,255,1));
+  }
+  0%,100% {
+    filter: drop-shadow(0 0 8px rgba(108,99,255,0.8));
+  }
+}
+
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition), background var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+}
+
+.nav-link-cta {
+  background: var(--accent);
+  color: var(--text-primary) !important;
+  font-weight: 600;
+  padding: 9px 20px;
+  box-shadow: 0 0 20px var(--accent-glow);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.nav-link-cta:hover {
+  background: var(--accent-light) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 24px rgba(108, 99, 255, 0.5);
+}
+
+
+.nav-link-cta {
+  background: var(--accent);
+  color: var(--text-primary) !important;
+  font-weight: 600;
+  padding: 9px 20px;
+  box-shadow: 0 0 20px var(--accent-glow);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.nav-link-cta:hover {
+  background: var(--accent-light) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 24px rgba(108, 99, 255, 0.5);
+}
+
+.nav-link-cta.active {
+  background: var(--accent-dark) !important;
+}
+
+@media (max-width: 480px) {
+  .navbar-container {
+    padding: 0 16px;
+  }
+
+  .navbar-logo {
+    font-size: 1.2rem;
+  }
+
+  .nav-link:not(.nav-link-cta) {
+    display: none;
+  }
+}
