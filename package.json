@@ -1,13 +1,14 @@
 {
   "name": "live-poll",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server/server.js",
   "scripts": {
-    "server": "npm start --prefix server",
+    "server": "node server/server.js",
     "client": "npm start --prefix client",
-    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "node server/server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
     "build": "npm run build --prefix client",
-    "start:prod": "npm run build && npm start --prefix server",
+    "start:prod": "npm run build && npm run server",
     "install-all": "npm install --prefix client && npm install --prefix server"
   },
   "author": "",
